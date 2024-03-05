@@ -8,7 +8,7 @@ PROBLEMA: el 13/02 Se rompio la herramienta de trabajo(computadora)...
 
 Solucion: La computadora se disponibilizo nuevamente el 26/03, retomamos el proyecto
 
-Temas pendientes para este sprint:
+## Temas pendientes para este sprint:
 
 * Desarrollo de todas las clases para que cada vista cumpla su función
 * Pruebas en el formulario de Registro
