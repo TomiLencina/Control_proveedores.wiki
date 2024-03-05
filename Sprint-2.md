@@ -17,7 +17,7 @@ Solucion: La computadora se disponibilizo nuevamente el 26/03, retomamos el proy
 * Pruebas para insertar y ver el listado de los pedidos en curso
 * Aplicar medidas de ciberseguridad
 
-Temas listos de este sprint:
+## Temas listos de este sprint:
 -Se desarrollaron todas las clases para cada vista {Inicio-Main-Mispedidos-Mostrar-Proveedor-Registrar-Usuario- DaoUsuario(bd)}
 
 -Se realizaron pruebas en el formulario de registro, logra conectarse y registrar nuevos datos en la bd con éxito(sin aplicar medidas de seguridad aun)
@@ -29,7 +29,7 @@ Temas listos de este sprint:
 - Los pedidos se registran correctamente y la vista de mostrar funciona perfectamente, agregar btn para actualizar o eliminar un pedido
 
 
-Temas que pasan al siguiente Sprint:
+## Temas que pasan al siguiente Sprint:
 -Medidas de seguridad:
 1)el usuario para registrarse se debe registrar unicamente con el mail de la empresa
 (ttt@empresa.com) Esto se debe validar a nivel front y a nivel bd(por ahora solo nivel front, abria que consultar en la tabla de la empresa a los mails registrados y encaso de estar alli se autoriza al registro de la cuenta)
