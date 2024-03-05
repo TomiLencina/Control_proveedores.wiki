@@ -3,10 +3,10 @@ fecha fin: 2/2
 
 #  Temas a debatir:
  
-Configurar Android Studio, con la versión correspondiente
-Definir las interfases las cuales se van a mostrar
-Definir la estructura de la base de datos
-Definir que tipo de base de datos se utilizara "MySQL" o "SQLite"# 
+* Configurar Android Studio, con la versión correspondiente
+* Definir las interfases las cuales se van a mostrar
+* Definir la estructura de la base de datos
+* Definir que tipo de base de datos se utilizara "MySQL" o "SQLite"# 
 
 Temas listos:
 
