@@ -31,10 +31,11 @@ Solucion: La computadora se disponibilizo nuevamente el 26/03, retomamos el proy
 
 ## Temas que pasan al siguiente Sprint:
 -Medidas de seguridad:
-1)el usuario para registrarse se debe registrar unicamente con el mail de la empresa
-(ttt@empresa.com) Esto se debe validar a nivel front y a nivel bd(por ahora solo nivel front, abria que consultar en la tabla de la empresa a los mails registrados y encaso de estar alli se autoriza al registro de la cuenta)
-2)En login se deben limitar el numero de intentos fallidos al introducir el usuario y la contraseña.
-3)Utilizar contraseñas seguras. (+8 caracteres, incluyendo Mayusc. y minusc., combinando letras y numeros)
+1. el usuario para registrarse se debe registrar unicamente con el mail de la empresa
+ (ttt@empresa.com) Esto se debe validar a nivel front y a nivel bd(por ahora solo nivel front, abria que consultar en la tabla de la empresa a los mails 
+ registrados y encaso de estar alli se autoriza al registro de la cuenta)
+2. En login se deben limitar el numero de intentos fallidos al introducir el usuario y la contraseña.
+3. Utilizar contraseñas seguras. (+8 caracteres, incluyendo Mayusc. y minusc., combinando letras y numeros)
 
 
 
