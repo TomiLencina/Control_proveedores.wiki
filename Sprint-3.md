@@ -12,7 +12,7 @@ En login se deben limitar el numero de intentos fallidos al introducir el usuari
 Utilizar contraseñas seguras. (+8 caracteres, incluyendo Mayusc. y minusc., combinando letras y numeros)
 -Completar con la documentacion faltante(diagramas-pdf contando el desarrolo-casos de prueba,etc)
 
-Retrospective del sprint
+## Retrospective del sprint
 Finalice el sprint de la mejor manera, a pesar de las trabas en el camino pude completar todas las tareas propuestas...
 Aprendi mucho en el desarrollo de esta aplicacion, el paso a paso del desarrollo lo pueden observar en el pdf que comparti atravez del readme
 Contento con el resultado, ahora se que cosas debo mejorar para convertirme en un mejor programador
