@@ -11,6 +11,7 @@ fecha fin: 2/2
 Temas listos:
 
 # Android studio configurado : 
+        IDE : andorid studio
         version de android: 8.1.3
         version del compilador java: VERSION_1_8
 
